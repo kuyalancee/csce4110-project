@@ -115,7 +115,7 @@ pytest -v
 
 ---
 
-## Team Contributions (Module-Based)
+## Team Contributions
 
 | Member | Implementation Contribution | Report Contribution | Video Contribution |
 | :--- | :--- | :--- | :--- |
