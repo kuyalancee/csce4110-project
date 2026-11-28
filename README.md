@@ -56,7 +56,7 @@ The **Longest Common Subsequence (LCS) Explorer** is an interactive desktop appl
 ## Project Structure
 
 ```text
-lcs-explorer-team33/
+csce4110-project/
 ├── src/
 │   ├── main.py              # Application entry point
 │   ├── lcs_core.py          # Tabulated DP, traceback, multi-LCS & counters
