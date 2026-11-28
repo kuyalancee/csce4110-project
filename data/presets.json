@@ -1,0 +1,105 @@
+{
+  "gui_presets": [
+    {
+      "id": "clrs_textbook",
+      "name": "CLRS Textbook Example (ABCBDAB vs BDCABA)",
+      "seq_x": "ABCBDAB",
+      "seq_y": "BDCABA",
+      "description": "Classic textbook pair with LCS length 4 and 3 distinct valid LCS strings (BCAB, BCBA, BDAB)."
+    },
+    {
+      "id": "dna_alignment",
+      "name": "DNA Sequence Pair (AGGTAB vs GXTXAYB)",
+      "seq_x": "AGGTAB",
+      "seq_y": "GXTXAYB",
+      "description": "Standard bioinformatics sequence alignment example with unique LCS GTAB (length 4)."
+    },
+    {
+      "id": "multi_tie",
+      "name": "Multi-Tie Example (XMJYAUZ vs MZJAWXU)",
+      "seq_x": "XMJYAUZ",
+      "seq_y": "MZJAWXU",
+      "description": "Demonstrates repeated mismatch ties while converging on LCS MJAU (length 4)."
+    },
+    {
+      "id": "identical",
+      "name": "Identical Sequences (ALGORITHM vs ALGORITHM)",
+      "seq_x": "ALGORITHM",
+      "seq_y": "ALGORITHM",
+      "description": "Best-case diagonal path where every traceback character matches (length 9)."
+    },
+    {
+      "id": "disjoint",
+      "name": "Disjoint Sequences (ABCDEF vs UVWXYZ)",
+      "seq_x": "ABCDEF",
+      "seq_y": "UVWXYZ",
+      "description": "Zero-match pair yielding empty LCS and length 0."
+    }
+  ],
+  "benchmark_presets": [
+    {
+      "id": "bench_25",
+      "label": "Small (n = 25)",
+      "length_x": 25,
+      "length_y": 25,
+      "seed": 101,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_50",
+      "label": "Medium-Small (n = 50)",
+      "length_x": 50,
+      "length_y": 50,
+      "seed": 102,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_100",
+      "label": "Medium (n = 100)",
+      "length_x": 100,
+      "length_y": 100,
+      "seed": 103,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_150",
+      "label": "Medium-Large (n = 150)",
+      "length_x": 150,
+      "length_y": 150,
+      "seed": 104,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_200",
+      "label": "Large (n = 200)",
+      "length_x": 200,
+      "length_y": 200,
+      "seed": 105,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_300",
+      "label": "Extra Large (n = 300)",
+      "length_x": 300,
+      "length_y": 300,
+      "seed": 106,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_400",
+      "label": "Stress (n = 400)",
+      "length_x": 400,
+      "length_y": 400,
+      "seed": 107,
+      "alphabet": "ACGT"
+    },
+    {
+      "id": "bench_500",
+      "label": "Peak (n = 500)",
+      "length_x": 500,
+      "length_y": 500,
+      "seed": 108,
+      "alphabet": "ACGT"
+    }
+  ]
+}
