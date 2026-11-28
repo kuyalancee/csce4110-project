@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from matplotlib.backends.backend_agg import FigureCanvasAgg
+
 from src.benchmark import (
     benchmark_pair,
     create_benchmark_figure,
@@ -55,6 +57,10 @@ def test_run_preset_benchmarks_and_plot_export(tmp_path: Path) -> None:
 
     fig = create_benchmark_figure(suite, user_point=suite.points[1])
     assert len(fig.axes) == 2
+    assert fig.axes[0].get_title() == "Runtime vs. O(mn) Scaling"
+    assert fig.axes[1].get_title() == "Peak Memory vs. O(mn) Space"
+    canvas = FigureCanvasAgg(fig)
+    canvas.draw()
 
     out_png = tmp_path / "bench_plot.png"
     saved_path = save_benchmark_plot(suite, out_png, user_point=suite.points[1])
