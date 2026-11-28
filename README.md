@@ -1,6 +1,6 @@
 # Longest Common Subsequence (LCS) Explorer
 
-**Course:** CSCE 4110 - Algorithms
+**Course:** CSCE 4110 - Algorithms   
 **Team:** Team 33  
 **Author:** Lance Joseph A. Trasporto (11732752)  
 
