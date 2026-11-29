@@ -3,6 +3,8 @@
 **Course:** CSCE 4110 - Algorithms   
 **Team:** Team 33  
 **Author:** Lance Joseph A. Trasporto (11732752)  
+**Presentation Link:** https://youtu.be/kdGhApcwL0M  
+**Final Report:** [Final Report](docs/CSCE4110_Final_Report_Team33.pdf)
 
 ---
 
